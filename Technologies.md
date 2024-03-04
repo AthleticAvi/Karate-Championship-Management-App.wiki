@@ -1,6 +1,6 @@
 We are going to use: 
 
-### **For the backend:**
+### **Backend:**
 
 * Java
 * Spring-boot
@@ -9,7 +9,7 @@ We are going to use:
 * Tomcat 
 * Git
 
-### **For the frontend:**
+### **Frontend:**
 
 Still pending, will decide after the logic and backend classes are built and working.
 
