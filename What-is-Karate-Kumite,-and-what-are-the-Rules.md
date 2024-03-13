@@ -17,7 +17,7 @@ The countdown is stopped only upon the request of the main referee, or upon inju
 * One of the contestants can't continue due to injury. 
 
 ## The game has 3 types of points:
-1. **YUKO**(1 point) is awarded for Tsuki (straight punch) or Uchi (strike) to a scoring area.
+1. **YUKO** (1 point) is awarded for Tsuki (straight punch) or Uchi (strike) to a scoring area.
 2. **WAZA-ARI** (2 points) is awarded for CHUDAN kicks.
 3. **IPPON** (3 points) is awarded for JODAN kicks or any techniques against an opponent
 whose any part of the body other than the feet is in contact with the mat with exception
@@ -34,7 +34,7 @@ These warnings will cause the player to lose SENSHU (advantage) on the event he 
 
 ## **Official warnings**:
 
-1. **CHUI**(Warning) is given, up to three times, for smaller infractions that do not diminish the other Competitor’s chances of winning. 
+1. **CHUI** (Warning) is given, up to three times, for smaller infractions that do not diminish the other Competitor’s chances of winning. 
 2. **HANSOKU CHUI** (Warning of disqualification in the event of further infractions) Is given for more serious infractions that reduces the other Competitor’s chances of winning or to a Competitor for any further infraction if three CHUI has already been given. 
 
 ## **Penalties**
