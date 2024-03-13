@@ -3,6 +3,19 @@ The aim of each one is to score 8 points first and win the game.
 The game duration can be 1.5/2/3 minutes.
 The game is managed by a referee which is on the grounds with the players.
 
+To have a game, you need two contestants. 
+Once you have two contestants, each of them is assigned a color AKA/AO (Red, Blue) with red starting on the right side and blue on the left side of the main referee. 
+There should be 5 referees, one on each corner, and the main referee (5th) will be on the pitch to manage the game between the participants. 
+When the game is started, a countdown of two minutes is initiated. 
+The countdown is stopped only upon the request of the main referee, or upon injuries. 
+
+## The game is played until either: 
+* Time is over. 
+* One of the contestants scores 8 points.
+* One of the contestants conceives 4 fouls.
+* One of the contestants is disqualified. 
+* One of the contestants can't continue due to injury. 
+
 ## The game has 3 types of points:
 1. YUKO (1 point) is awarded for Tsuki (straight punch) or Uchi (strike) to a scoring area.
 2. WAZA-ARI (2 points) is awarded for CHUDAN kicks.
@@ -17,6 +30,7 @@ of Hiza-Gamae (One knee touching the mat while executing a technique).
 4. Wasting time.
 5. Violent.
 6. Disrespect.
+These warnings will cause the player to lose SENSHU (advantage) on the event he had it.
 
 ## **official warnings**:
 
@@ -37,31 +51,15 @@ opponent’s actions.
 
 The present contestant receives 8 YUKO points and is declared a winner.
 
-Kumite rules keep changing from year to year, but some core functionalities remain the same such as:
-* Points.
-* Penalties.
-* Number of referees.
-* Points needed to win.
+## Score keeping signs:
+![image](https://github.com/AthleticAvi/Karate-Championship-Management-App/assets/51062758/395e4bcc-a417-4d73-ace6-6c0736515b82)
 
-What changes are the win lose conditions. 
 
-But before we get into that let us review what a Kumite match run looks like: 
+## Deciding the winner:
 
-To have a game, you need two contestants. 
-
-Once you have two contestants, each of them is assigned a color AKA/AO (Red, Blue) with red starting on the right side and blue on the left side of the main referee. 
-
-There should be 5 referees, one on each corner, and the main referee (5th) will be on the pitch to manage the game between the participants. 
-
-When the game is started, a countdown of two minutes is initiated. 
-The countdown is stopped only upon the request of the main referee, or upon injuries. 
-
-## The game is played until either: 
-* Time is over. 
-* One of the contestants scores 8 points.
-* One of the contestants conceives 4 fouls.
-* One of the contestants is disqualified. 
-* One of the contestants can't continue due to injury. 
+1. Clear lead of eight points when the time is up.
+2. At the event of an equal score, the player **(SENSHU)** who scored first is the winner.
+3. When one competitor was disqualified by HANSOKU, SHIKKAKU, or KIKEN.
 
 For the full Kumite Rules you can refer to: https://www.wkf.net/pdf/WKF_Kumite_Competition_Rules_2024.pdf
 
