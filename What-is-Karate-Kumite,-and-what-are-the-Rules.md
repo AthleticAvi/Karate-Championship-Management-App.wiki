@@ -17,9 +17,9 @@ The countdown is stopped only upon the request of the main referee, or upon inju
 * One of the contestants can't continue due to injury. 
 
 ## The game has 3 types of points:
-1. YUKO (1 point) is awarded for Tsuki (straight punch) or Uchi (strike) to a scoring area.
-2. WAZA-ARI (2 points) is awarded for CHUDAN kicks.
-3. IPPON (3 points) is awarded for JODAN kicks or any techniques against an opponent
+1. **YUKO **(1 point) is awarded for Tsuki (straight punch) or Uchi (strike) to a scoring area.
+2. **WAZA-ARI** (2 points) is awarded for CHUDAN kicks.
+3. **IPPON** (3 points) is awarded for JODAN kicks or any techniques against an opponent
 whose any part of the body other than the feet is in contact with the mat with exception
 of Hiza-Gamae (One knee touching the mat while executing a technique). 
 
