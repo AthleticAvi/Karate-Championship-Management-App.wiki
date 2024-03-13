@@ -23,7 +23,7 @@ The countdown is stopped only upon the request of the main referee, or upon inju
 whose any part of the body other than the feet is in contact with the mat with exception
 of Hiza-Gamae (One knee touching the mat while executing a technique). 
 
-## The game has many types informal warnings that could warrant an official warning:
+## Informal warnings that could warrant an official warning:
 1. Out of bounds.
 2. Pushing.
 3. Grabbing.
@@ -32,7 +32,7 @@ of Hiza-Gamae (One knee touching the mat while executing a technique).
 6. Disrespect.
 These warnings will cause the player to lose SENSHU (advantage) on the event he had it.
 
-## **official warnings**:
+## **Official warnings**:
 
 1. **CHUI**(Warning) is given, up to three times, for smaller infractions that do not diminish the other Competitor’s chances of winning. 
 2. **HANSOKU CHUI** (Warning of disqualification in the event of further infractions) Is given for more serious infractions that reduces the other Competitor’s chances of winning or to a Competitor for any further infraction if three CHUI has already been given. 
