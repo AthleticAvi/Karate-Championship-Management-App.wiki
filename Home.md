@@ -7,7 +7,7 @@ This is meant to be a Karate Championship Management App.
 - Organize the winners list.
 - Provide control parameters to view ongoing matches, timer, points and participants names.
 
-We plan to create an easy to sue web application that can be used by any Karate instructor.
+We plan to create an easy to use web application that can be used by any Karate instructor.
 
 As a first step we are to create the Kumite (karate fight match) scoring system, which is intensive and has many rules.
 
