@@ -39,3 +39,11 @@ We need to create a design solution which will give the user the ability to:
 The app will then be responsible to list all the groups, and allow groups selection as per users need. 
 
 The app is responsible to keep track of changes made to groups (i.e. first part of the projects which logs games and scoring) the app will save the information and provide the finalists list with the names of the winners in each group. (The app can be accessed by multiple users, both users can make changes to different groups simultaneously and log changes).
+
+---
+
+## Where the project is now
+
+The Kumite scoring backend (part 1) is built: a match runs, scores, penalises, ends itself by the rules and produces an explained result, over a REST API backed by MongoDB. See **[Backend Status](Backend-Status)** for what exists today, what does not, and the handful of places where the code and the [rules page](What-is-Karate-Kumite,-and-what-are-the-Rules) disagree and need a decision.
+
+Not yet started: real-time push to a scoreboard, security, the championship layer (part 2 above), and the frontend.
